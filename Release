@@ -1,23 +1,23 @@
-Origin: WU Tahoe‘s Repo
-Label: WU Tahoe‘s Repo
+Origin: Ace Prime‘s Repo
+Label: Ace Prime‘s Repo
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: 抖音douyin：mm091207
-Date: Sat, 14 Nov 2026 12:35:53 UTC
+Date: Mon, 23 Nov 2026 18:32:08 UTC
 
 MD5Sum:
  08cb9039564f64537a6c367b885bc08c 4671 Packages
- e59597f69fe105382257cfe08a0f7e25 2031 Packages.gz
+ 5d9bafe9587fb30f5426f4dd06f533ff 2031 Packages.gz
  4f8a4f77303436a4c0a0a9188940643f 2038 Packages.zst
  6feb0706d7972c3ee74c2735d5e03591 2174 Packages.bz2
  80c30995f78fa8e9935d97fbd7839313 1952 Packages.xz
 
 SHA256:
  2c7d8ca0099800f34d200652119ea4900e4d73cb6635ee47b7bf27e2e2be4cd7 4671 Packages
- 6e8765eb04b953222e33bf95912fdd674c2e50aef3dea2ac02f5847720f013a5 2031 Packages.gz
+ f28de39e31e8f8b81ca96b01a068ac0fb92c4fbbe5bab6f4087c17989f5f0b53 2031 Packages.gz
  320d4f0d492c3d29e46b6f9dfd40422999ffd3f2f67e7bbb305c3bfe8bdf1d57 2038 Packages.zst
  c638075302429df05f456ebe1255ebeb818f39c39b51043365a9aaae72beb4c1 2174 Packages.bz2
  363fbd2d937a63141fae53decd96d7e7552a0e8cc6bf203472fcc4f045fc8ad9 1952 Packages.xz
