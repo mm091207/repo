@@ -53,3 +53,23 @@ Description: 仿iPadOS
 Author: khanhduytran0
 Name: TrollPad
 
+Package: com.bazik1337.ios2627anims
+Version: 1.4.7
+Architecture: iphoneos-arm64e
+Maintainer: bazik1337
+Installed-Size: 240
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik.codexgenie27, com.bazik.genie27
+Replaces: com.bazik.codexgenie27
+Filename: debs/ace.iOS27a.deb
+Size: 43654
+MD5sum: 8f9f4359bf5819c7e27456dcd709f8c2
+SHA1: 772955be2d6a9e285e7335dc407bb045a518dbc5
+SHA256: 967ec783a8219dc57b9a7a2916310d25299739d185338fe1360311245e1984de
+Section: Tweaks
+Homepage: https://t.me/ba31k_tweaks
+Description: iOS 27 app open and close animations. Authors: bazik1337 (Telegram @bazik1337). Channel: https://t.me/ba31k_tweaks
+Author: bazik1337 (@bazik1337)
+Name: iOS 27 Animations
+
