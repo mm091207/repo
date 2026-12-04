@@ -36,6 +36,22 @@ Author: Banana
 Icon: https://chinesebuilding.club/pic/cydia.png
 Name: Duo状态栏
 
+Package: ace.ios27a
+Version: 1.4.7
+Architecture: iphoneos-arm64e
+Maintainer: Ace Prime‘s ’repo
+Installed-Size: 240
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/ace.iOS27a.deb
+Size: 33332
+MD5sum: ba0c9b43e5c6b82021690ad4e61bbe51
+SHA1: d25c19f761fa51a21086b830d8d42ae27a2611b0
+SHA256: 40033b52fbfac7b705a022c8479d695fcdf0783d7509c968040e99c060ca204e
+Description: 移植iOS27动画
+Author: bazik1337
+Name: iOS 27 Animations
+
 Package: ace.trollpad
 Version: 1.3
 Architecture: iphoneos-arm64e
@@ -52,24 +68,4 @@ SHA256: 609b037f6c294f9df9651a0dc7b83d3e32bd23e10a83f339f34aef9ac097b37c
 Description: 仿iPadOS
 Author: khanhduytran0
 Name: TrollPad
-
-Package: com.bazik1337.ios2627anims
-Version: 1.4.7
-Architecture: iphoneos-arm64e
-Maintainer: bazik1337
-Installed-Size: 240
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik.codexgenie27, com.bazik.genie27
-Replaces: com.bazik.codexgenie27
-Filename: debs/ace.iOS27a.deb
-Size: 43654
-MD5sum: 8f9f4359bf5819c7e27456dcd709f8c2
-SHA1: 772955be2d6a9e285e7335dc407bb045a518dbc5
-SHA256: 967ec783a8219dc57b9a7a2916310d25299739d185338fe1360311245e1984de
-Section: Tweaks
-Homepage: https://t.me/ba31k_tweaks
-Description: iOS 27 app open and close animations. Authors: bazik1337 (Telegram @bazik1337). Channel: https://t.me/ba31k_tweaks
-Author: bazik1337 (@bazik1337)
-Name: iOS 27 Animations
 

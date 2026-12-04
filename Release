@@ -6,19 +6,19 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: 抖音douyin：mm091207
-Date: Fri, 04 Dec 2026 19:20:40 UTC
+Date: Fri, 04 Dec 2026 19:29:22 UTC
 
 MD5Sum:
- f59f5281f7decff3fce5865a7349992e 2315 Packages
- b7b67b7ab61422621efbdfc2e91e9b44 1047 Packages.gz
- d3fdea3b20d9dfcd16cd07af244a2bce 1055 Packages.zst
- 08dc4f2b1e9633adced2087392a6f284 1201 Packages.bz2
- c2af91209082ef612bc364a065ea4640 1048 Packages.xz
+ 0b5c06959f7f1e6bd2ea5117c1b86ae0 2793 Packages
+ 46f76905a5069c17ce2b64e6d44707fc 1222 Packages.gz
+ db496670bacbbad3ae5130ed189968ab 1236 Packages.zst
+ 02bdb6daaa863ca01d4a1288051bd815 1401 Packages.bz2
+ 66598d3b3648d1b1638ac39130842615 1208 Packages.xz
 
 SHA256:
- 3f4f91b741a9dc8f7ecb18b9c67cf98f24ce7dad5fbec91fd5033eeefa69aeec 2315 Packages
- c7b5b673f2a3408ed9aca0d82b10eeea34a6fe96d4ddcd9b499ecf0513df29d5 1047 Packages.gz
- a3169be794fb096bfee620ac2781c19e2853a701d8c8dbd59c042e6394f21a58 1055 Packages.zst
- f1dc2e93c3458898ab2773795a4f68ebae52a62aa1fbfdbb5472354843c0eefa 1201 Packages.bz2
- 6aa249dcdbd4dc467c3676b25248c8911a95932eb4f3472c1b46cd961e030bb5 1048 Packages.xz
+ af682c56725259c4a71d5aff66c425ffdfa4a60ad0ea1b153c0581e00addd2a6 2793 Packages
+ a6f2c39fc420b894e97b806b6db7bfb5231e7bb330c87bcc1be6f290a6312775 1222 Packages.gz
+ ec154c062218e24147e9c17f967478e3de216b5b2f0cdae8b5bda360e34cbffd 1236 Packages.zst
+ c886ada8921d4dbbce4fb6022a442251066c40bdbcdcf7bb715ddf82245ffaa5 1401 Packages.bz2
+ d5054b7aece9d0ae0d70fdc05a673c25204e622889440c38f8694eb8f2998ac0 1208 Packages.xz
 
