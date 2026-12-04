@@ -10,9 +10,9 @@ Replaces: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11
 Provides: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
 Filename: debs/ace.afc2d.deb
 Size: 1812
-MD5sum: 5d14a55864dd96cf2c005b8e9b9aa159
-SHA1: 1811ea69526853195ec1b64ee580de78ae8fca71
-SHA256: e2de8a97e4c364df00a9d8fa543fb2d8e30853de9308c3f562d34eac4d071118
+MD5sum: 2c10b2a0a3abac89a4d95e1bc0a17889
+SHA1: ab714126b424774f3e4fde176a04b8d18ccc97ec
+SHA256: cc51cca0fb5178ddf44ae08908eefc7199ba470b67eb1bbff1a5744f6684c8dd
 Description: 在电脑上直接读取系统文件
 Author: Saurik, Cannathea
 Icon: https://chinesebuilding.club/pic/cydia.png
@@ -27,14 +27,32 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 16.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
 Conflicts: com.82flex.singlevpn
 Filename: debs/ace.duo.deb
-Size: 108396
-MD5sum: bb43c20bbe13d33784283d5466cadd94
-SHA1: c7d42d437dea5cfeba7c284daa6513943c6a9ca5
-SHA256: 330cfbb42a82a4646f0dead318b5c914d0c5d4c74d7289841a6b944236d6a3d6
+Size: 108612
+MD5sum: 76aeb2d69ab250884bacf0e202c816b9
+SHA1: 8040543eed7dba8f2969c46cccd84273d9b73f70
+SHA256: 08c6e82a88af0c2e24a6f283708d70c8baad6ac67200ede1fd3d81d5cab99bab
 Description: 仿iPhone Duo状态栏的圆形图标
 Author: Banana
 Icon: https://chinesebuilding.club/pic/cydia.png
 Name: Duo状态栏
+
+Package: ace.ios18c
+Version: 3.0-beta
+Architecture: iphoneos-arm64e
+Maintainer: Ace Prime‘s repo
+Installed-Size: 22808
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader
+Filename: debs/ace.iOS18c.deb
+Size: 12219868
+MD5sum: 6c8fecce96bef490324906c029335439
+SHA1: 8ffee9dfefee109db513f1625d5e2febb35d3dc6
+SHA256: cfe437d748fd2b6daeb6dad5dce830e25b9cab52f53cd96ae302b904c9a88697
+Description: iOS18控制中心
+Author: evgeniy558
+Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+Name: ControlCenter18
+Sileodepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
 Package: ace.ios27a
 Version: 1.4.7
@@ -44,10 +62,10 @@ Installed-Size: 240
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/ace.iOS27a.deb
-Size: 33332
-MD5sum: ba0c9b43e5c6b82021690ad4e61bbe51
-SHA1: d25c19f761fa51a21086b830d8d42ae27a2611b0
-SHA256: 40033b52fbfac7b705a022c8479d695fcdf0783d7509c968040e99c060ca204e
+Size: 33348
+MD5sum: 757778c59bfa51003b94f2241037b764
+SHA1: 4ea7016d466f243e83b0dfc7741a62cfc7c522e7
+SHA256: b4a5428f886cdf72c7a17f84c952a367e1a0477a6909e4d7be526089fe4ed32e
 Description: 移植iOS27动画
 Author: bazik1337
 Name: iOS 27 Animations
@@ -61,86 +79,11 @@ Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), plistbuddy
 Conflicts: com.dao.trollpad.cn
 Filename: debs/ace.trollpad.deb
-Size: 32076
-MD5sum: 40afc04a9386a2ad605da88206d5b9ae
-SHA1: b07f37ad016c68fe4ab00b87c98670f0cdd4f0d2
-SHA256: 609b037f6c294f9df9651a0dc7b83d3e32bd23e10a83f339f34aef9ac097b37c
+Size: 32064
+MD5sum: e097a37f20b1aaf74c34945185ceffab
+SHA1: 0a5505da0a22da85db50a071cd6a21d50d1bd97c
+SHA256: b440f81d98a21cdd21fd9ed51cad8cabc071545120d2bb807544789cab55503a
 Description: 仿iPadOS
 Author: khanhduytran0
 Name: TrollPad
-
-Package: com.evgeniy558.controlcenter18
-Version: 3.0-beta
-Architecture: iphoneos-arm64e
-Maintainer: evgeniy558
-Installed-Size: 22808
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader
-Filename: debs/ace.iOS18c.deb
-Size: 13712888
-MD5sum: dad960e4efa1525f17cbe0d9b57e0f9e
-SHA1: f97f70c7ee16b60729467401e94f7d1a3b663bd4
-SHA256: 54f10fea7fbb4fee93460fa7d521fc8d2c3850b6d25cd10769970e4a2dc3c0be
-Section: Tweaks
-Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
- ControlCenter18 brings the full iOS 18 Control Center to iOS 16 and 17. It's not a theme or a reskin: modules, pages and gestures work the same way they do on iOS 18.
- .
- iPhone only. iPad is not supported.
- .
- Pages and Customizable Modules
- Control Center is no longer limited to a single page. Add as many pages as you like and move between them with a swipe or with the indicator on the side. Every module is customizable: change the size of any module to 1×1, 1×2 or 2×2. Some modules, such as the player, can be resized even more flexibly.
- .
- Editing Right in Control Center
- Tap "+" in the top-left corner of the screen or press and hold an empty spot to enter edit mode. Move modules or remove the ones you don't need right in Control Center, with no need to open Settings.
- .
- Connectivity Module
- Wi-Fi, Bluetooth, AirDrop, Cellular Data, Personal Hotspot, VPN and Airplane Mode are all together in the new Connectivity module. Open the module to see all of its buttons as a list.
- .
- Player
- The player module now shows the album artwork, with a soft glow around it that matches the colors of the song that's playing, just like on iOS 18.
- .
- Everything Else
- Focus, Flashlight, Timer, Calculator, Camera, Code Scanner, Silent Mode, Hearing and other system modules are redrawn in the iOS 18 style. Shortcut and Open App controls are included too, and Settings › Control Center looks like it does on iOS 18, including "Reset Control Center".
- .
- Settings
- You'll find the tweak in Settings › ControlCenter18. It's turned off after installation, so turn it on and respring. There you can also save your layout as a preset to import later, and if SpringBoard ever crashes, send us the crash log in one tap (logs are kept for 3 days).
- .
- Before You Start
- Turn off other tweaks that change Control Center: themes, module styles and custom layouts. ControlCenter18 draws the whole Control Center itself, so they will conflict.
- .
- This is a beta. If something doesn't work, send us the crash log from the settings and we'll fix it.
- .
- ControlCenter18 переносит полноценный пункт управления из iOS 18 на iOS 16 и 17. Это не тема и не перерисовка: модули, страницы и жесты работают так же, как на iOS 18.
- .
- Только iPhone. iPad не поддерживается.
- .
- Страницы и настраиваемые модули
- Пункт управления больше не ограничен одной страницей. Добавляйте сколько угодно страниц и удобно переключайтесь между ними свайпами или с помощью индикатора сбоку. Каждый модуль настраивается: у любого модуля можно изменить размер на 1×1, 1×2 или 2×2. А у некоторых модулей, например у плеера, размер настраивается ещё гибче.
- .
- Редактирование прямо в шторке
- Нажмите «+» в левом верхнем углу экрана или зажмите свободное место, чтобы войти в режим редактирования. Перемещайте модули и убирайте ненужные прямо в пункте управления — заходить для этого в настройки не нужно.
- .
- Модуль связи
- Wi-Fi, Bluetooth, AirDrop, сотовые данные, режим модема, VPN и авиарежим собраны в новом модуле связи. Откройте модуль, чтобы увидеть все его кнопки в виде списка.
- .
- Плеер
- Модуль плеера теперь показывает обложку, а вокруг неё — лёгкое свечение в цвет проигрываемой песни, точно так же, как на iOS 18.
- .
- Всё остальное
- Фокусирование, фонарик, таймер, калькулятор, камера, сканер кода, бесшумный режим, слух и другие системные модули перерисованы в стиле iOS 18. Есть и элементы управления «Быстрая команда» и «Открыть приложение», а раздел «Настройки» › «Пункт управления» выглядит так же, как в iOS 18, вместе с кнопкой «Сбросить пункт управления».
- .
- Настройки
- Твик находится в разделе «Настройки» › «ControlCenter18». После установки он выключен — включите его и сделайте респринг. Там же можно сохранить пресет, импортировать, а ещё отправить нам крашлог.
- .
- Перед началом
- Отключите другие твики, которые меняют пункт управления: темы, стили модулей и собственные раскладки. ControlCenter18 сам рисует весь пункт управления, поэтому они будут конфликтовать.
- .
- Это бета-версия. Если что-то не работает, отправьте нам крашлог из настроек, и мы всё исправим.
- .
- .
- Repo: https://repo.ya-ebal.mom
-Author: evgeniy558
-Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
-Name: ControlCenter18
-Sileodepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
